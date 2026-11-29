@@ -37,14 +37,14 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <p style="margin:0 0 8px"><strong>Don't have the app yet?</strong></p>
 <p style="margin:0">Handiplan is in testing. Ask the person who invited you to add you as a tester in TestFlight. Once it's installed, come back and tap this link again.</p>
 </div>
-<div class="card" id="desk" hidden><p style="margin:0">Open this link on the iPhone where Handiplan is installed.</p></div>
+<div class="card" id="desk" hidden><p style="margin:0">Open this link on the phone where Handiplan is installed.</p></div>
 <script>
 (function(){
   var t = new URLSearchParams(location.search).get("t") || "";
   var url = "homeledger://join" + (t ? "?t=" + encodeURIComponent(t) : "");
   document.getElementById("open").href = url;
-  var mobile = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  if (!mobile) { document.getElementById("desk").hidden = false; document.getElementById("msg").textContent = "This invite opens in the iPhone app."; return; }
+  var mobile = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (!mobile) { document.getElementById("desk").hidden = false; document.getElementById("msg").textContent = "This invite opens in the Handiplan app on your phone."; return; }
   if (!t) { document.getElementById("msg").textContent = "This link is missing its invite code. Ask for a new invite."; return; }
   setTimeout(function(){ location.href = url; }, 150);
 })();

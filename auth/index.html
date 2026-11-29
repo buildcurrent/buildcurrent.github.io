@@ -45,7 +45,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
   if (err) out.set("error_description", err);
   var url = "homeledger://auth-callback" + (out.toString() ? "?" + out.toString() : "");
   document.getElementById("open").href = url;
-  var mobile = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var mobile = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   if (!mobile) { document.getElementById("desk").hidden = false; document.getElementById("msg").textContent = "Almost there."; return; }
   if (!code && !err) { document.getElementById("msg").textContent = "This link is missing its sign-in code. Request a new link in the app."; return; }
   setTimeout(function(){ location.href = url; }, 150);
