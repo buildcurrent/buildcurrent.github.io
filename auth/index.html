@@ -33,7 +33,6 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <h1>Opening Handiplan&hellip;</h1>
 <p class="updated" id="msg">If nothing happens, tap the button below.</p>
 <p><a id="open" class="btn" href="homeledger://auth-callback">Open Handiplan</a></p>
-<div class="card" id="desk" hidden><p style="margin:0">This sign-in link only works on the phone where Handiplan is installed. Open the email on that phone and tap the link there.</p></div>
 <script>
 (function(){
   var q = new URLSearchParams(location.search);
@@ -46,7 +45,8 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
   var url = "homeledger://auth-callback" + (out.toString() ? "?" + out.toString() : "");
   document.getElementById("open").href = url;
   var mobile = /iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  if (!mobile) { document.getElementById("desk").hidden = false; document.getElementById("msg").textContent = "Almost there."; return; }
+  // On a computer, finish signing in to the browser version (handiplan.com/app).
+  if (!mobile) { location.replace("/app/auth-callback" + (out.toString() ? "?" + out.toString() : "")); return; }
   if (!code && !err) { document.getElementById("msg").textContent = "This link is missing its sign-in code. Request a new link in the app."; return; }
   setTimeout(function(){ location.href = url; }, 150);
 })();

@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>Handiplan</title>
+<script>
+// Deep links into the browser app (handiplan.com/app/...) land here; hand the route to the app.
+if (location.pathname.indexOf("/app/") === 0) location.replace("/app/?r=" + encodeURIComponent(location.pathname + location.search + location.hash));
+else location.replace("/");
+</script>
