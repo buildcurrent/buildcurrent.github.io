@@ -24,6 +24,11 @@ th{background:#F1ECE3}
 .caps{font-weight:600}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
 a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:14px}
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:22px 0 6px}
+.stores a{display:block;line-height:0}
+.stores img{height:52px;width:auto}
+.stores a.gp img{height:76px;margin:-12px}
+.alt{color:var(--muted);font-size:15px;margin:6px 0 0}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 @media (max-width:520px){nav{gap:12px;font-size:14px}h1{font-size:26px}}
 </style></head>
@@ -33,6 +38,11 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <h1>A calm place to plan your home.</h1>
 <p class="updated">Handiplan for iPhone, Android and your browser, in English and Spanish</p>
 <p>Plan, schedule and budget home repairs in one place. Set what matters now, soon or someday, see what's coming up on a calendar, and check whether a job is worth doing yourself or worth hiring out.</p>
+<div class="stores">
+<a href="https://apps.apple.com/app/handiplan/id6836084596" aria-label="Download Handiplan on the App Store"><img src="badges/app-store.svg" alt="Download on the App Store"></a>
+<a class="gp" href="https://play.google.com/store/apps/details?id=com.handiplan.app" aria-label="Get Handiplan on Google Play"><img src="badges/google-play.png" alt="Get it on Google Play"></a>
+</div>
+<p class="alt">Free. On a computer? <a href="/app/">Open Handiplan in your browser</a>.</p>
 <div class="card">
 <ul style="margin:0">
 <li>Owner-set priorities and a pop-up calendar</li>
@@ -41,7 +51,6 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <li>Excel and CSV export for Smartsheet Gantt</li>
 </ul>
 </div>
-<p><a class="btn" href="/app/">Open Handiplan in your browser</a></p>
 <p>Questions? <a href="support/">Get support</a>.</p>
 </main>
 <footer>Handiplan &middot; <a href="mailto:support@handiplan.com">support@handiplan.com</a></footer>
