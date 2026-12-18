@@ -1,18 +1,24 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<!-- Google tag (Google Analytics). Website pages only; the app at /app is not tagged. -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KX3FQMG5"></script>
+<!-- Google tag (Google Analytics). Website pages only; the app at /app is not tagged.
+     Owner opt-out: visit handiplan.com/?internal=1 once per browser (?internal=0 undoes it); the tag then never loads there. -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  // Owner opt-out: visit handiplan.com/?internal=1 once per browser (?internal=0 undoes it).
-  try {
-    var q = new URLSearchParams(location.search).get('internal');
-    if (q === '1') localStorage.setItem('hp_internal', '1');
-    if (q === '0') localStorage.removeItem('hp_internal');
-    if (localStorage.getItem('hp_internal') === '1') gtag('set', {traffic_type: 'internal'});
-  } catch (e) {}
+  (function () {
+    var skip = false;
+    try {
+      var q = new URLSearchParams(location.search).get('internal');
+      if (q === '1') localStorage.setItem('hp_internal', '1');
+      if (q === '0') localStorage.removeItem('hp_internal');
+      skip = localStorage.getItem('hp_internal') === '1';
+    } catch (e) {}
+    if (skip) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KX3FQMG5';
+    document.head.appendChild(s);
+  })();
 </script>
 <meta charset="utf-8"><meta name="impact-site-verification" value="ea6bf723-54f4-4682-bc4e-c9be1e1c5f54">
 <meta name="viewport" content="width=device-width,initial-scale=1">
