@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<!-- Google tag (Google Analytics). Website pages only; the app at /app is not tagged.
+     Owner opt-out: visit handiplan.com/?internal=1 once per browser (?internal=0 undoes it); the tag then never loads there. -->
+<script>
+  (function () {
+    var skip = false;
+    try {
+      var q = new URLSearchParams(location.search).get('internal');
+      if (q === '1') localStorage.setItem('hp_internal', '1');
+      if (q === '0') localStorage.removeItem('hp_internal');
+      skip = localStorage.getItem('hp_internal') === '1';
+    } catch (e) {}
+    if (skip) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KX3FQMG5';
+    document.head.appendChild(s);
+  })();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Apps for Planning and Budgeting Home Repairs | Handiplan</title><meta name="description" content="Looking for an app to plan and budget home repairs? A plain comparison of Handiplan, HomeZada, Centriq, Under My Roof and spreadsheets, and who each one suits.">
+<link rel="canonical" href="https://handiplan.com/guides/best-app-for-planning-home-repairs/">
+<meta property="og:title" content="Best Apps for Planning and Budgeting Home Repairs | Handiplan"><meta property="og:description" content="Looking for an app to plan and budget home repairs? A plain comparison of Handiplan, HomeZada, Centriq, Under My Roof and spreadsheets, and who each one suits."><meta property="og:url" content="https://handiplan.com/guides/best-app-for-planning-home-repairs/"><meta property="og:type" content="article">
+<link rel="icon" href="data:image/jpeg;base64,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"><link rel="apple-touch-icon" href="data:image/jpeg;base64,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"><style>
+:root{--bg:#FAF7F2;--ink:#2B2A27;--muted:#6B675F;--line:#E7E1D6;--accent:#4F7A5A;--card:#FFFFFF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+header img{width:40px;height:40px;border-radius:10px}
+header a{white-space:nowrap;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
+nav{margin-left:auto;display:flex;gap:16px;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+nav a[aria-current]{color:var(--accent);font-weight:600}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px}
+h2{font-size:20px;margin:34px 0 8px}
+.updated{color:var(--muted);font-size:15px;margin:0 0 22px}
+a{color:var(--accent)}
+ul{padding-left:22px}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{background:#F1ECE3}
+.caps{font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:14px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){nav{gap:12px;font-size:14px}h1{font-size:26px}}
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:22px 0 6px}
+.stores a{display:block;line-height:0}
+.stores img{height:52px;width:auto}
+.stores a.gp img{height:76px;margin:-12px}
+.alt{color:var(--muted);font-size:15px;margin:6px 0 0}
+.scroll{overflow-x:auto}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0}
+.tier,.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tier b{display:block;font-size:18px}
+.steps{display:grid;gap:8px;margin:16px 0;padding:0;list-style:none}
+.answer{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:14px 18px;margin:18px 0}
+.note{color:var(--muted);font-size:15px}
+.guides{list-style:none;padding:0}.guides li{margin:0 0 14px}.guides a{font-weight:600}.guides span{display:block;color:var(--muted);font-size:15px}
+</style><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is there a free app for budgeting home repairs?","acceptedAnswer":{"@type":"Answer","text":"Yes. Handiplan is free on iPhone, Android and the web, with a yearly budget, a home fund and the cost of each job. Some shopping and pro-finder links in the app earn a small commission, which is how it stays free."}},
+{"@type":"Question","name":"What's the best app for planning and budgeting home repairs?","acceptedAnswer":{"@type":"Answer","text":"It depends on what you need most. Handiplan is built for planning repairs, seeing what they'll cost and deciding what to do yourself, and it's free. HomeZada adds home finances and an inventory on its Premium plan. Centriq focuses on appliance manuals and warranties, and Under My Roof on home inventory for Apple devices."}},
+{"@type":"Question","name":"Can I share a home repair plan with my partner?","acceptedAnswer":{"@type":"Answer","text":"In Handiplan, yes. Invite a partner or housemate and you share the same tasks, calendar and budget, even across iPhone and Android."}},
+{"@type":"Question","name":"How do I decide whether to do a repair myself?","acceptedAnswer":{"@type":"Answer","text":"The first question is whether the job is safe and allowed. After that, it comes down to the pro's quote compared with the cost of your materials and the hours it would take you."}}
+]}
+</script></head><body><div class="wrap">
+<header><img src="data:image/jpeg;base64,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" alt=""><a href="/">Handiplan</a><nav><a href="/guides/" aria-current=page>Guides</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav></header>
+<main>
+<h1>What's the best app for planning and budgeting home repairs?</h1>
+<p class="updated">Updated December 2026</p>
+<p><em>We make Handiplan, so we've tried to be fair about where other apps fit better.</em></p>
+
+<div class="answer">
+<p><strong>Short answer:</strong> the best app depends on what you need most. If your main goal is to plan repairs, see what they'll cost and decide what to do yourself, <strong>Handiplan</strong> is built for exactly that, and it's free on iPhone, Android and the web. If you also want a home inventory and home finances in the same app, <strong>HomeZada</strong> covers more ground on its Premium plan ($118 a year). If you mainly want appliance manuals and warranties in one place, <strong>Centriq</strong> is built for that. For a home inventory on Apple devices, <strong>Under My Roof</strong> is well reviewed.</p>
+</div>
+
+<h2>What to look for in a home repair planning app</h2>
+<ul>
+<li><strong>A way to sort what's urgent.</strong> Most homes have a long list. You need to see the few things that matter this month.</li>
+<li><strong>Costs ahead of time.</strong> A view of what's coming up over the next year, so big bills don't come as a surprise.</li>
+<li><strong>Help deciding DIY or hire.</strong> Doing a job yourself only saves money if the savings are worth your time.</li>
+<li><strong>Sharing.</strong> If you live with a partner or housemate, you both need the same list, even on different phones.</li>
+<li><strong>A fair price.</strong> Planning repairs shouldn't add another subscription unless you'll use the extra features.</li>
+</ul>
+
+<h2>How the main options compare</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>App</th><th>Best for</th><th>Budget and costs</th><th>DIY or hire help</th><th>Price</th><th>Devices</th></tr></thead>
+<tbody>
+<tr><td>Handiplan</td><td>Planning, scheduling and budgeting repairs</td><td>Yearly budget, home fund, cost of each job</td><td>Yes, a calculator</td><td>Free</td><td>iPhone, Android, web</td></tr>
+<tr><td>HomeZada</td><td>Home inventory, finances and maintenance</td><td>Home finances and projects, on Premium</td><td>Not a main feature</td><td>Free plan for inventory; Premium $118 a year</td><td>Web, works on phones</td></tr>
+<tr><td>Centriq</td><td>Manuals, recalls and warranties for appliances</td><td>No</td><td>No</td><td>Free app; subscription for more</td><td>iPhone, web</td></tr>
+<tr><td>Under My Roof</td><td>Home inventory and maintenance records</td><td>No</td><td>No</td><td>Free up to 10 items; $34.99 a year</td><td>iPhone, iPad, Mac</td></tr>
+<tr><td>A spreadsheet</td><td>Full control, if you'll keep it up</td><td>Whatever you build</td><td>Whatever you build</td><td>Free</td><td>Anywhere</td></tr>
+</tbody>
+</table>
+</div>
+<p>Apps like Angi and Thumbtack are good for finding and booking pros, but they aren't built to plan and budget your whole list. Prices and features above are from each app's store listing or website in December 2026.</p>
+
+<h2>When Handiplan is the right pick</h2>
+<ul>
+<li>You want one list of everything the house needs, sorted into now, soon and someday.</li>
+<li>You want to see the next 12 months of costs and put money aside for them.</li>
+<li>You're weighing whether to do jobs yourself. Handiplan's calculator shows what you'd save per hour of your time, adjusted for how hard the job is. You set the value of your own time.</li>
+<li>You share the house with someone on a different phone. Handiplan homes can be shared across iPhone and Android.</li>
+<li>You'd rather use the app in Spanish. The whole app is available in English and Spanish.</li>
+</ul>
+
+<h2>When another app fits better</h2>
+<ul>
+<li><strong>You want a full home inventory for insurance.</strong> Under My Roof or Centriq is built around that.</li>
+<li><strong>You want home finances and an inventory in the same app.</strong> HomeZada's Premium plan covers both.</li>
+<li><strong>You want a long track record.</strong> Handiplan launched in December 2026, so it has fewer reviews than older apps.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Is there a free app for budgeting home repairs?</h3>
+<p>Yes. Handiplan is free on iPhone, Android and the web, with a yearly budget, a home fund and the cost of each job. Some shopping and pro-finder links in the app earn a small commission, which is how it stays free.</p>
+<h3>How much should I budget for home repairs each year?</h3>
+<p>It depends on your home's age and condition. Our guide on <a href="/guides/which-home-repairs-first/">which repairs come first</a> covers two common rules of thumb and how to adjust them.</p>
+<h3>Can I share a home repair plan with my partner?</h3>
+<p>In Handiplan, yes. Invite a partner or housemate and you share the same tasks, calendar and budget, even if one of you uses iPhone and the other Android.</p>
+<h3>How do I decide whether to do a repair myself?</h3>
+<p>The first question is whether the job is safe and allowed. After that, it comes down to the pro's quote compared with your materials and your time. Our <a href="/guides/diy-or-hire/">DIY-or-hire guide</a> walks through it step by step.</p>
+<h3>What if a repair costs more than I have saved?</h3>
+<p>There are several ways to pay, some far cheaper than others. See <a href="/guides/how-to-pay-for-home-repairs/">how to pay for a big home repair</a>.</p>
+
+<h2>More guides</h2>
+<ul>
+<li><a href="/guides/first-year-homeowner-checklist/">First-year homeowner checklist</a></li>
+<li><a href="/guides/diy-or-hire/">DIY or hire a pro? How to decide on any home repair</a></li>
+<li><a href="/guides/which-home-repairs-first/">Which home repairs come first?</a></li>
+<li><a href="/guides/how-to-pay-for-home-repairs/">How to pay for a big home repair</a></li>
+</ul>
+
+<h2>Try Handiplan</h2>
+<p>Handiplan is a free app for planning, scheduling and budgeting home repairs. It works on iPhone, Android and the web, in English and Spanish.</p>
+<div class="stores">
+<a href="https://apps.apple.com/app/handiplan/id6836084596" aria-label="Download Handiplan on the App Store"><img src="/badges/app-store.svg" alt="Download on the App Store"></a>
+<a class="gp" href="https://play.google.com/store/apps/details?id=com.handiplan.app" aria-label="Get Handiplan on Google Play"><img src="/badges/google-play.png" alt="Get it on Google Play"></a>
+</div>
+<p class="alt">Free. On a computer? <a href="/app/">Open Handiplan in your browser</a>.</p>
+</main>
+<footer>Handiplan &middot; <a href="mailto:support@handiplan.com">support@handiplan.com</a></footer>
+</div></body></html>
