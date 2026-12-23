@@ -1,0 +1,26 @@
+# Handiplan
+
+> Handiplan is a free app for planning, scheduling and budgeting home repairs. It sorts jobs into now, soon and someday, shows them on a calendar, tracks a 12-month budget and home fund, and has a calculator for deciding whether to do a job yourself or hire a pro. It works on iPhone, Android and the web, in English and Spanish. It is made by Build Current, LLC.
+
+Key facts:
+- Price: free. Some shopping links (Home Depot, Amazon) and the pro finder (Angi) are affiliate links.
+- Platforms: iPhone (App Store), Android (Google Play) and a web app at https://handiplan.com/app/
+- Languages: English and Spanish
+- Sharing: a partner or housemate can share the same tasks, calendar and budget across iPhone and Android
+- Launched: December 2026
+
+## App
+- [App Store](https://apps.apple.com/app/handiplan/id6836084596)
+- [Google Play](https://play.google.com/store/apps/details?id=com.handiplan.app)
+- [Web app](https://handiplan.com/app/)
+
+## Guides
+- [First-year homeowner checklist](https://handiplan.com/guides/first-year-homeowner-checklist/): what new homeowners usually check in the first week, first month and each season
+- [DIY or hire a pro?](https://handiplan.com/guides/diy-or-hire/): safety first, then the savings, then the savings per hour of your time
+- [Which home repairs come first?](https://handiplan.com/guides/which-home-repairs-first/): sorting repairs into now, soon and someday, plus yearly budget rules of thumb
+- [How to pay for a big home repair](https://handiplan.com/guides/how-to-pay-for-home-repairs/): savings, insurance, repair programs, home equity, loans and cards
+- [Best apps for planning and budgeting home repairs](https://handiplan.com/guides/best-app-for-planning-home-repairs/): Handiplan compared with HomeZada, Centriq, Under My Roof and spreadsheets
+
+## Support
+- [Support](https://handiplan.com/support/), support@handiplan.com
+- [Privacy policy](https://handiplan.com/privacy/)
